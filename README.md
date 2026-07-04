@@ -18,15 +18,19 @@ Outside of that, I've run three Kubernetes clusters from scratch with kubeadm, u
 
 ## What I'm good at
 
-I'd rather be genuinely solid at a smaller list than a shallow "expert" in everything — this is what I'd actually trust myself to debug at 2am.
+I focus on building depth in a smaller set of technologies rather than collecting a long list of tools.
 
-**CI/CD & Infrastructure as Code**
+**Platform & Infrastructure**
 <p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="36" height="36"/>&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="36" height="36"/>&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="kubernetes" width="36" height="36"/>&nbsp;&nbsp;
-<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" alt="helm" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://argo-cd.readthedocs.io/en/stable/assets/logo.png" alt="argocd" width="36" height="36"/>&nbsp;&nbsp;
 <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="36" height="36"/>&nbsp;&nbsp;
-<img src="https://argo-cd.readthedocs.io/en/stable/assets/logo.png" alt="argocd" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="36" height="36"/>
 </p>
 
 **Observability & Security**
@@ -51,20 +55,33 @@ I'd rather be genuinely solid at a smaller list than a shallow "expert" in every
 **Learning right now**
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="36" height="36"/>&nbsp;&nbsp;
-<img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original-wordmark.svg" alt="azure" width="36" height="36"/>&nbsp;&nbsp;
 <img src="https://opentelemetry.io/img/logos/opentelemetry-horizontal-color.svg" alt="opentelemetry" width="90" height="36"/>
 </p>
 
-## A project worth looking at
+## Featured Projects
 
-**Monetique Eye — Root Cause Intelligence Engine**
-The core of my internship project. Diagnoses infrastructure incidents by correlating metrics and logs instead of relying on someone manually piecing it together from five different dashboards.
+**Monetique Eye**
+Root-cause analysis platform for payment systems, built with Spring Boot, Elasticsearch, Prometheus, Grafana, React, Falco, and Ansible.
 
-## Right now
+**Kubernetes Platform**
+Three-node kubeadm cluster with GitOps deployments via Argo CD and automated backups with Velero.
 
-- Deploying my final-year project, Monetique Eye, and writing up the academic report alongside it
-- Working through AWS hands-on practice, heading toward an EKS migration and the Cloud Practitioner certification
-- Picking up Terraform and OpenTelemetry to round out the observability and IaC side of my stack
+**DevOps Pipeline**
+Jenkins CI/CD pipeline integrating SonarQube, Trivy, Harbor, and Kubernetes deployment.
+
+## Certifications
+
+- AWS Certified Cloud Practitioner — in progress
+- Preparing for the Certified Kubernetes Administrator (CKA)
+
+## Current Focus
+
+- Kubernetes
+- Observability
+- Platform engineering
+- Incident response
+- Cloud infrastructure
 
 ## Get in touch
 
