@@ -1,6 +1,6 @@
 # Youssef Ben Arous
 
-DevOps engineer in training, currently building observability and incident-intelligence tooling for a fintech payments platform. Based in Tunis.
+DevOps engineer , currently building observability and incident-intelligence tooling for a fintech payments platform. Based in Tunis.
 
 ## What I'm working on
 
