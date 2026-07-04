@@ -18,20 +18,53 @@ Outside of that, I've run three Kubernetes clusters from scratch with kubeadm, u
 
 ## What I'm good at
 
-**Comfortable with:** Docker, Kubernetes, Jenkins, Ansible, Prometheus, Grafana, ELK, Java/Spring, React
+I'd rather be genuinely solid at a smaller list than a shallow "expert" in everything — this is what I'd actually trust myself to debug at 2am.
 
-**Learning right now:** AWS (working toward hands-on production use and an EKS migration), Terraform, OpenTelemetry
+**CI/CD & Infrastructure as Code**
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="kubernetes" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://argo-cd.readthedocs.io/en/stable/assets/logo.png" alt="argocd" width="36" height="36"/>
+</p>
 
-I'd rather be genuinely solid at a smaller list than a shallow "expert" in everything — the list above is what I'd actually trust myself to debug at 2am.
+**Observability & Security**
+<p align="left">
+<img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" alt="prometheus" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://falco.org/img/brand/falco-logo.svg" alt="falco" width="36" height="36"/>
+</p>
+
+**Development**
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="36" height="36"/>
+</p>
+
+**Learning right now**
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="36" height="36"/>&nbsp;&nbsp;
+<img src="https://opentelemetry.io/img/logos/opentelemetry-horizontal-color.svg" alt="opentelemetry" width="90" height="36"/>
+</p>
 
 ## A project worth looking at
 
 **Monetique Eye — Root Cause Intelligence Engine**
 The core of my internship project. Diagnoses infrastructure incidents by correlating metrics and logs instead of relying on someone manually piecing it together from five different dashboards.
 
-## GitHub activity
+## Right now
 
-![Youssef's GitHub stats](https://github-readme-stats.vercel.app/api?username=youssefba10&show_icons=true&count_private=true&hide_border=true)
+- Deploying my final-year project, Monetique Eye, and writing up the academic report alongside it
+- Working through AWS hands-on practice, heading toward an EKS migration and the Cloud Practitioner certification
+- Picking up Terraform and OpenTelemetry to round out the observability and IaC side of my stack
 
 ## Get in touch
 
