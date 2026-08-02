@@ -4,7 +4,7 @@ DevOps engineer , currently building observability and incident-intelligence too
 
 ## What I'm working on
 
-I'm finishing my degree in Computer Engineering at ESPRIT, and for my final-year internship I'm building **Monetique Eye** at Monetique Tunisie — a monitoring and root-cause analysis platform for their interbank payment systems. It's the kind of project where things actually break in production and you have to figure out why, fast.
+I'm a devops Engineer, I'm building **Monetique Eye** at Monetique Tunisie — a monitoring and root-cause analysis platform for their interbank payment systems. It's the kind of project where things actually break in production and you have to figure out why, fast.
 
 Concretely, that's meant:
 
